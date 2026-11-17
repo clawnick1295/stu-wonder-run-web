@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/face.webp">
+<title>Stu's Wonder Run 3D · Rio (test)</title>
+<style>html,body{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;color:#3b2a1a;background:#9fd3f2;height:100%;margin:0;font-family:"Baloo 2",Arial Rounded MT Bold,Trebuchet MS,system-ui,sans-serif;overflow:hidden}#c{width:100%;height:100%;display:block;position:fixed;inset:0}.hud{pointer-events:none;position:fixed;inset:0}.pill{background:#fffaf0e0;border-radius:999px;align-items:center;gap:8px;padding:6px 14px 6px 8px;font-size:22px;font-weight:800;display:flex;position:absolute;box-shadow:0 3px #78461440}.btn{pointer-events:auto;cursor:pointer;color:#5a3a1a;background:#fffaf0e6;border:0;border-radius:999px;justify-content:center;align-items:center;width:46px;height:46px;padding:0;font-size:22px;display:flex;box-shadow:0 3px #78461440}#pause{left:calc(12px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));position:absolute}#coins{left:calc(68px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));height:34px}.coin{background:radial-gradient(circle at 35% 35%,#fff3a0,#ffc531 45%,#d88a00);border-radius:50%;width:26px;height:26px;box-shadow:inset 0 0 0 3px #e9a414}#mute{right:calc(12px + env(safe-area-inset-right));top:calc(12px + env(safe-area-inset-top));position:absolute}#gemslot{right:calc(66px + env(safe-area-inset-right));top:calc(12px + env(safe-area-inset-top));background:#fffaf0e0;border-radius:50%;justify-content:center;align-items:center;width:46px;height:46px;display:flex;position:absolute;box-shadow:0 3px #78461440}.gem{clip-path:polygon(50% 0,100% 35%,50% 100%,0 35%);background:#c9c2b8;width:20px;height:24px}.gem.on{filter:drop-shadow(0 0 6px #7fe8ff);background:linear-gradient(160deg,#c8fbff,#3fd2ff 50%,#1b7fe0)}#journey{left:50%;bottom:calc(18px + env(safe-area-inset-bottom));background:#fffaf0bf;border-radius:999px;width:min(70vw,420px);height:14px;position:absolute;transform:translate(-50%);box-shadow:0 2px #78461433}#jfill{background:linear-gradient(90deg,#ffd36b,#ff9e3d);border-radius:999px;width:0;position:absolute;top:0;bottom:0;left:0}#jface{background:#fff url(assets/face.webp) 50%/cover;border:3px solid #fff8ea;border-radius:50%;width:38px;height:38px;margin:-19px 0 0 -19px;position:absolute;top:50%;left:0;box-shadow:0 2px 4px #00000040}#jgoal{text-align:center;width:34px;height:34px;margin-top:-22px;font-size:26px;line-height:34px;position:absolute;top:50%;right:-16px}#spin{left:calc(14px + env(safe-area-inset-left));bottom:calc(52px + env(safe-area-inset-bottom));background:conic-gradient(#7fd8ff var(--p,360deg),#ffffff59 0);border-radius:50%;justify-content:center;align-items:center;width:58px;height:58px;display:flex;position:absolute;box-shadow:0 3px #1e507840}#spin span{background:#fff8ea;border-radius:50%;justify-content:center;align-items:center;width:46px;height:46px;font-size:26px;display:flex}#spin.cool span{opacity:.5}.screen{text-align:center;pointer-events:auto;background:linear-gradient(#fff0d700,#ffe2b48c 60%,#ffd6a0cc);flex-direction:column;justify-content:center;align-items:center;gap:14px;display:flex;position:fixed;inset:0}.hidden{display:none!important}h1{color:#fff;text-shadow:0 4px #e8743a,0 6px 12px #00000040;letter-spacing:.5px;margin:0;font-size:clamp(34px,9vw,56px);line-height:1}h2{color:#7a3e12;margin:0;font-size:clamp(20px,5vw,28px)}.big{pointer-events:auto;cursor:pointer;font:inherit;color:#fff;background:linear-gradient(#ffb347,#ff7a2f);border:0;border-radius:999px;padding:14px 44px;font-size:30px;font-weight:800;box-shadow:0 6px #c4501a,0 10px 20px #0003}.big:active{transform:translateY(3px);box-shadow:0 3px #c4501a}.small{background:linear-gradient(#7fd0ff,#3a9de8);padding:10px 26px;font-size:20px;box-shadow:0 5px #23709e}.tips{color:#6b3d18;flex-wrap:wrap;justify-content:center;gap:10px;font-size:15px;font-weight:700;display:flex}.tips div{background:#fffaf0d9;border-radius:14px;padding:6px 10px}.stars{justify-content:center;gap:14px;display:flex}.star{color:#7a3e12;opacity:.35;flex-direction:column;align-items:center;font-size:14px;font-weight:800;transition:all .4s;display:flex;transform:scale(.8)}.star b{color:#ffc531;text-shadow:0 4px #d88a00;font-size:62px;line-height:1}.star.on{opacity:1;transform:scale(1)}#sticker{color:#c2364c;background:#fff;border-radius:999px;padding:6px 14px;font-size:16px;font-weight:800;box-shadow:0 3px #00000026}#loading{color:#7a3e12;font-size:20px;font-weight:800}.tag{color:#00000059;pointer-events:none;font-size:11px;position:fixed;bottom:4px;right:8px}</style>
+  <script type="module" crossorigin src="./assets/index-DwITsVM2.js"></script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="hud hidden" id="hud">
+  <button class="btn" id="pause" aria-label="Pause">❚❚</button>
+  <div class="pill" id="coins"><div class="coin"></div><span id="ccount">0</span></div>
+  <div id="gemslot"><div class="gem" id="gemicon"></div></div>
+  <button class="btn" id="mute" aria-label="Sound">🔊</button>
+  <div id="spin"><span>🌀</span></div>
+  <div id="journey"><div id="jfill"></div><div id="jface"></div><div id="jgoal">⛰️</div></div>
+</div>
+<div class="screen" id="title" style="justify-content:space-between;padding:calc(54px + env(safe-area-inset-top)) 0 calc(40px + env(safe-area-inset-bottom));box-sizing:border-box">
+  <div><h1>Stu's Wonder Run</h1>
+  <h2>Rio · 3D test</h2>
+  </div><div style="display:flex;flex-direction:column;align-items:center;gap:14px"><div id="loading">Loading Rio…</div>
+  <button class="big hidden" id="play">Play ▶</button>
+  <div class="tips"><div>👆 Tap = jump</div><div>✊ Hold = higher</div><div>👇 Swipe down = duck</div></div>
+</div></div>
+<div class="screen hidden" id="paused"><h1>Paused</h1><button class="big" id="resume">Go ▶</button><button class="big small" id="restart">Start over</button></div>
+<div class="screen hidden" id="end">
+  <h1>Cristo Redentor!</h1>
+  <h2 id="endsub">You made it to the Wonder</h2>
+  <div class="stars"><div class="star" id="s1"><b>★</b>Explorer</div><div class="star" id="s2"><b>★</b>Treasure</div><div class="star" id="s3"><b>★</b>Gem</div></div>
+  <div id="sticker" class="hidden">❤️ No-bump sticker!</div>
+  <div class="pill" style="position:static"><div class="coin"></div><span id="ecoins">0</span></div>
+  <button class="big" id="again">Again ↻</button>
+</div>
+<div class="tag">3D test build</div>
+</body>
+</html>
